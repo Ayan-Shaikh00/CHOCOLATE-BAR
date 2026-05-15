@@ -1,0 +1,185 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+html , body {
+    height: 100%;
+    width: 100%;
+    background-color:rgb(224, 217, 118);
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: brown;
+}
+
+li{
+    list-style: none;
+    font-size: 30px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}
+
+nav{
+    height: 100px;
+    border:1px solid black;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-radius: 50px
+}
+
+ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+header{
+    height:750px;
+    border-radius: 50px;
+    background-color:rgb(118, 224, 136);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: relative;
+}
+
+#ha1{
+    position: absolute;
+    top:30px;
+    left: 40px;
+    font-size: 70px;
+}
+
+#a1:hover{
+    color: rgb(235, 235, 101);
+}
+
+#ha2{
+    position: absolute;
+    top:120px;
+    left: 60px;
+    font-size: 50px;
+}
+
+.img1{
+    position: absolute;
+    top: 200px;
+    left:54rem;
+    border:15px solid yellowgreen;
+    border-radius: 50px;
+}
+
+#p1{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    width: 700px;
+    position: absolute;
+    top:220px;
+    left:80px;
+}
+
+main{
+    height:750px;
+    border-radius: 50px;
+    background-color:rgb(118, 173, 224);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: relative;
+}
+
+#ha3{
+    position: absolute;
+    top:30px;
+    left: 40px;
+    font-size: 70px;
+}
+
+#ha4{
+    position: absolute;
+    top:120px;
+    left: 60px;
+    font-size: 50px;
+}
+
+.img2{
+    position: absolute;
+    top: 200px;
+    left:5rem;
+    border:15px solid rgb(50, 78, 205);
+    border-radius: 50px;
+}
+
+#p2{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    width: 700px;
+    position: absolute;
+    top:220px;
+    left:30rem;
+}
+
+#a2:hover{
+    color:rgb(218, 189, 245);
+}
+
+footer{
+    height:750px;
+    border-radius: 50px;
+    background-color:rgb(224, 118, 118);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    position: relative;
+}
+
+#ha5{
+    position: absolute;
+    top:30px;
+    left: 40px;
+    font-size: 70px;
+}
+
+#ha6{
+    position: absolute;
+    top:120px;
+    left: 60px;
+    font-size: 50px;
+}
+
+.img3{
+    position: absolute;
+    top: 130px;
+    left:53rem;
+    border:15px solid rgb(211, 45, 45);
+    border-radius: 50px;
+}
+
+#p3{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    width: 700px;
+    position: absolute;
+    top:220px;
+    left:4rem;
+}
+
+.last{
+    height:100px;
+    width: 100%;
+    background-color:rgb(118, 190, 224);
+    position: absolute;
+    bottom: 0px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 15px solid black;
+    border-radius: 50px;
+}
+
+#a4:hover{
+    color:rgb(175, 99, 247);
+}
